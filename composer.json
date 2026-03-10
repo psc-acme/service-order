@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/service-order",
+    "description": "Package service-order for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ServiceOrder\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "symfony/process": "^7.0",
+        "symfony/symfony": "^6.3",
+        "psc-acme/bridge-invoice": "^1.0",
+        "psc-acme/gateway-invoice": "^1.0"
+    },
+    "require-dev": {
+        "rector/rector": "^1.0",
+        "webforge/object-asserter": "^2.0.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
